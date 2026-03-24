@@ -14,7 +14,7 @@ describe('Route Components', () => {
       </MemoryRouter>
     );
     expect(screen.getByText('Dashboard')).toBeInTheDocument();
-    expect(screen.getByText('No jobs yet. In the next step, you will load a realistic dataset.')).toBeInTheDocument();
+    expect(screen.getByText(/jobs found/)).toBeInTheDocument();
   });
 
   it('Saved renders with correct title', () => {
@@ -24,7 +24,7 @@ describe('Route Components', () => {
       </MemoryRouter>
     );
     expect(screen.getByText('Saved Jobs')).toBeInTheDocument();
-    expect(screen.getByText('No saved jobs yet.')).toBeInTheDocument();
+    expect(screen.getByText('No saved jobs yet')).toBeInTheDocument();
   });
 
   it('Digest renders with correct title', () => {

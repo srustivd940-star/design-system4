@@ -78,3 +78,18 @@
   accent-color: var(--color-accent);
   cursor: pointer;
 }
+
+.settings__actions {
+  margin-top: var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-3);
+}
+
+.settings__saved-message {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-success);
+  font-weight: 500;
+}
